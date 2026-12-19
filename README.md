@@ -22,5 +22,8 @@ These are rebuilt from scratch on synthetic data to show the approach:
 | [support-bot-evals](https://github.com/ARKAKDI/support-bot-evals) | Evals for a RAG support bot: 24 hard chats, rule-based graders, quality and cost per model, weekly run in GitHub Actions |
 | [bug-repro-agent](https://github.com/ARKAKDI/bug-repro-agent) | Reproduces bug reports in Chromium with Playwright and drafts the bug report; an LLM turns free text into executable steps |
 | [ticket-triage](https://github.com/ARKAKDI/ticket-triage) | Matches tickets to known bugs with TF-IDF, sends borderline cases to review or an LLM check, measured on labelled tickets |
+| [support-kb-rag](https://github.com/ARKAKDI/support-kb-rag) | Retrieval for a support knowledge base: BM25, embeddings and hybrid search, reranking, recall@k / MRR / nDCG on labelled questions |
+| [support-agent-graph](https://github.com/ARKAKDI/support-agent-graph) | Multi-agent LangGraph pipeline for tickets: planner, parallel workers, judge with revisions, retries, timeouts and handover to a human |
+| [goal-browser-agent](https://github.com/ARKAKDI/goal-browser-agent) | Browser agent on Playwright: goal, navigate, done; guardrails for risky buttons and task evals with independent checks |
 
-**Stack:** Python, Playwright, OpenRouter, RAG, evals, GitHub Actions, n8n, REST APIs.
+**Stack:** Python, LangGraph, Playwright, OpenRouter, RAG, embeddings, evals, GitHub Actions, n8n, REST APIs.
